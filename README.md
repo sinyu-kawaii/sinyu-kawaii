@@ -1,4 +1,4 @@
-### Hello I'm sinyu-kawaii 👋
+### Hello I'm sinyu 👋
 
 <p>
   <a href="mailto:your-email@gmail.com">

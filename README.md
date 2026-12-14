@@ -1,19 +1,12 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=435&lines=Hello+I'm+sinyu!;IT+Student+at+VKU;Arch+Linux+%26+Software+Tinkerer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=435&lines=Hello+I'm+sinyu-kawaii!;IT+Student+at+VKU;Arch+Linux+%26+Software+Tinkerer" alt="Typing SVG" />
   <br/>
   <img src="https://komarev.com/ghpvc/?username=sinyu-kawaii&color=8b5cf6&style=flat-square&label=Profile+views" alt="Profile views" />
 </div>
 
-<p>
-  <a href="mailto:your-email@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=flat-square&logo=gmail&logoColor=white" />
-  </a>
-  <img src="https://img.shields.io/badge/VKU-Information_Technology-1f425f?style=flat-square&logo=academia&logoColor=white" />
-  <img src="https://img.shields.io/badge/Location-Da_Nang,_VN-2ea44f?style=flat-square" />
-</p>
-<b>### Hello I'm sinyu 👋 </b>
-<br>
-I ❤️ **Software Development**!
+### Hello I'm sinyu 👋
+
+I ❤️ **Software Development & Linux Tinkering**!
 
 🎓 *IT Student at Vietnam - Korea University of Information and Communication Technology (VKU).*
 

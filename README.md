@@ -32,7 +32,7 @@ motto: "Keep calm and check the logs :("
     </td>
     <td width="36%" align="center" valign="middle">
     <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/sinyu-kawaii/sinyu-kawaii/blob/main/miku-white.png?raw=true">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/sinyu-kawaii/sinyu-kawaii/blob/main/miku.png?raw=true">
   <img src="https://github.com/sinyu-kawaii/sinyu-kawaii/blob/main/miku.png?raw=true" width="175" alt="Companion">
   </picture>
       <br/>

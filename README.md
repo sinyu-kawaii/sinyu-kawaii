@@ -3,7 +3,6 @@
   <br/>
   <img src="https://komarev.com/ghpvc/?username=sinyu-kawaii&color=8b5cf6&style=flat-square&label=Profile+views" alt="Profile views" />
 </div>
-### Hello I'm sinyu 👋
 
 <p>
   <a href="mailto:your-email@gmail.com">
@@ -12,7 +11,8 @@
   <img src="https://img.shields.io/badge/VKU-Information_Technology-1f425f?style=flat-square&logo=academia&logoColor=white" />
   <img src="https://img.shields.io/badge/Location-Da_Nang,_VN-2ea44f?style=flat-square" />
 </p>
-
+<b>### Hello I'm sinyu 👋 </b>
+<br>
 I ❤️ **Software Development**!
 
 🎓 *IT Student at Vietnam - Korea University of Information and Communication Technology (VKU).*

@@ -4,6 +4,18 @@
   <img src="https://komarev.com/ghpvc/?username=sinyu-kawaii&color=8b5cf6&style=flat-square&label=Profile+views" alt="Profile views" />
 </div>
 
+<pre>
+        ┌──────────────┐       ┌─────────────────────────────────────────┐
+        │  /  /  /  /  │       │  ~/sinyu-kawaii $ echo "Welcome!"       │
+        │ /  /  /  /   │       │  > Status: Chilling in the rain...      │
+        │/  /  ／l、   │       │  > Trying to get through the BSOD...    │
+        └───（ﾟ､ ｡ ７──┘       └─────────────────────────────────────────┘
+              l  ~ヽ
+              じしf_,)ノ
+       ._________________________________________________________________.
+</pre>
+</div>
+
 ### Hello I'm sinyu 👋
 
 I ❤️ **Software Development & Linux Tinkering**!
@@ -31,9 +43,7 @@ motto: "Keep calm and check the logs :("
       </pre>
     </td>
     <td width="36%" align="center" valign="middle">
-    <picture>
-  <img src="https://github.com/sinyu-kawaii/sinyu-kawaii/blob/main/mikuai.png?raw=true" width="175" alt="Companion">
-  </picture>
+      <img src="https://github.com/sinyu-kawaii/sinyu-kawaii/blob/main/mikuai.png?raw=true" width="175" alt="Companion" />
       <br/>
       <sub>💬 <i>"git push --force? Đừng có dại nhé! Dump!"</i></sub>
     </td>

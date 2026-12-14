@@ -1,3 +1,8 @@
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=435&lines=Hello+I'm+sinyu!;IT+Student+at+VKU;Arch+Linux+%26+Software+Tinkerer" alt="Typing SVG" />
+  <br/>
+  <img src="https://komarev.com/ghpvc/?username=sinyu-kawaii&color=8b5cf6&style=flat-square&label=Profile+views" alt="Profile views" />
+</div>
 ### Hello I'm sinyu 👋
 
 <p>
@@ -33,7 +38,10 @@ motto: "Keep calm and check the logs :("
       </pre>
     </td>
     <td width="36%" align="center" valign="middle">
-      <img src="https://github.com/sinyu-kawaii/sinyu-kawaii/blob/main/miku.png?raw=true" width="175" alt="Companion" />
+    <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/sinyu-kawaii/sinyu-kawaii/blob/main/miku-white.png?raw=true">
+  <img src="https://github.com/sinyu-kawaii/sinyu-kawaii/blob/main/miku.png?raw=true" width="175" alt="Companion">
+  </picture>
       <br/>
       <sub>💬 <i>"git push --force? Đừng có dại nhé! Dump!"</i></sub>
     </td>

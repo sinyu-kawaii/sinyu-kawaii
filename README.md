@@ -4,17 +4,22 @@
   <img src="https://komarev.com/ghpvc/?username=sinyu-kawaii&color=8b5cf6&style=flat-square&label=Profile+views" alt="Profile views" />
 </div>
 
+<table align="center">
+  <tr>
+    <td>
 <pre>
-        ┌──────────────┐       ┌─────────────────────────────────────────┐
-        │  /  /  /  /  │       │  ~/sinyu-kawaii $ echo "Welcome!"       │
-        │ /  /  /  /   │       │  > Status: Chilling in the rain...      │
-        │/  /  ／l、   │       │  > Trying to get through the BSOD...    │
-        └───（ﾟ､ ｡ ７──┘       └─────────────────────────────────────────┘
-              l  ~ヽ
-              じしf_,)ノ
-       ._________________________________________________________________.
+┌──────────────┐       ┌─────────────────────────────────────────┐
+│  /  /  /  /  │       │  ~/sinyu-kawaii $ echo "Welcome!"       │
+│ /  /  /  /   │       │  > Status: Chilling in the rain...      │
+│/  /  ／l、   │       │  > Trying to get through the BSOD...    │
+└───（ﾟ､ ｡ ７──┘       └─────────────────────────────────────────┘
+      l  ~ヽ
+      じしf_,)ノ
+._________________________________________________________________.
 </pre>
-</div>
+    </td>
+  </tr>
+</table>
 
 ### Hello I'm sinyu 👋
 
